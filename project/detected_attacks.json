@@ -1,0 +1,6 @@
+{
+  "source": "login_attempts.log",
+  "detected_count": 0,
+  "analysis_duration_seconds": 0.0016396045684814453,
+  "detected_attacks": []
+}

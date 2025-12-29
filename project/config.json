@@ -1,0 +1,8 @@
+{
+  "threshold1_count": 5,
+  "threshold1_minutes": 10,
+  "threshold2_count": 10,
+  "threshold2_minutes": 30,
+  "whitelist_file": "whitelist_ips.txt",
+  "output_file": "detected_attacks.json"
+}
